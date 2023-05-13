@@ -9,17 +9,6 @@ class Asignatura:
     pass    # Nos permite ejecutar el código sin que nos de error
 ```
 
-### constructor
-Usamos ___init___ para inicializar los atributos de la clase y self para hacer referencia a los atributos de la clase.
-
-
-```python
-class Asignatura:
-    def __init__(self, nombre, nota):
-        self.nombre = nombre
-        self.nota = nota
-```
-
 ### Atributos de clase
 Los atributos de clase son aquellos que son compartidos por todas las instancias de la clase. Se definen dentro de la clase pero fuera de los métodos.
 
@@ -112,9 +101,56 @@ class AsignaturaComputacion(Asignatura):
 ```
 
 ## Objetos
+Los objetos son instancias de una clase. En python todo es un objeto, incluso las clases.
+
+```python
+# En nuestro archivo main.py
+from asignatura import Asignatura, AsignaturaComputacion
+
+asignatura = Asignatura("Programación", 5.0)
+asignatura_computacion = AsignaturaComputacion("Programación", 5.0, "Python")
+
+print(asignatura)
+
+print(asignatura_computacion)
+```
 
 
 ## Constructores
 
+### Constructor por defecto
+El constructor por defecto es el constructor que no recibe parámetros. En python no es necesario definirlo, pero si se define, se hace de la siguiente manera:
+
+```python
+class Asignatura:
+    def __init__(self):
+        pass
+```
+
+### Constructor con parámetros
+
+```python
+class Asignatura:
+    def __init__(self, nombre, nota):
+        self.nombre = nombre
+        self.nota = nota
+```
+
 
 ## Tabla comparativa
+
+| Característica | Java | Python |
+| --- | --- | --- |
+| Definición de Clase | Se define una clase con la palabra clave `class` y se utiliza `{}` para delimitar el cuerpo de la clase. | Se define una clase con la palabra clave `class` y se utiliza `:` para delimitar el cuerpo de la clase. |
+| Constructor | Se utiliza el método `public ClassName()` para el constructor. | Se utiliza el método `def __init__(self)` para el constructor. |
+| Herencia | Se utiliza la palabra clave `extends` para heredar de una clase. | Se pone la clase de la que se hereda entre paréntesis en la definición de la clase. |
+| Encapsulamiento | Se utilizan modificadores de acceso (public, private, protected) para restringir el acceso a los miembros de la clase. | Todos los miembros de la clase son públicos por defecto. Se utiliza un guión bajo `_` para indicar que un miembro de la clase es privado (pero esto es sólo una convención y no se aplica ninguna restricción). |
+| Polimorfismo | Se permite el polimorfismo mediante el uso de la herencia y la interfaz. | Se permite el polimorfismo, pero no se necesita una estructura especial para ello (como una interfaz). |
+| Métodos de instancia | No es necesario incluir un parámetro especial para los métodos de instancia. | Es necesario incluir `self` como el primer parámetro de los métodos de instancia. |
+| Palabra clave para referirse a la instancia actual | `this` | `self` |
+
+
+## Bibliografía en formato APA
+> BeginnersGuide - Python Wiki. (n.d.). https://wiki.python.org/moin/BeginnersGuide
+
+> Python, R. (2023). Object-Oriented Programming (OOP) in Python 3. realpython.com. https://realpython.com/python3-object-oriented-programming/
