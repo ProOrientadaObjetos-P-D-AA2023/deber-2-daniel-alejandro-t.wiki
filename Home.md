@@ -150,7 +150,16 @@ class Asignatura:
 | Palabra clave para referirse a la instancia actual | `this` | `self` |
 
 
-## Bibliografía en formato APA
+## Biliografía en formato APA
 > BeginnersGuide - Python Wiki. (n.d.). https://wiki.python.org/moin/BeginnersGuide
 
 > Python, R. (2023). Object-Oriented Programming (OOP) in Python 3. realpython.com. https://realpython.com/python3-object-oriented-programming/
+
+> Krishna, A. (2022). Object-Oriented Programming in Python. freeCodeCamp.org. https://www.freecodecamp.org/news/object-oriented-programming-in-python/
+
+
+> Diaz, D. (2023). A Beginner’s Guide to Python Object-Oriented Programming (OOP). Kinsta®. https://kinsta.com/blog/python-object-oriented-programming/
+
+> Python Tutorial. (2022, July 16). Python Object-Oriented Programming (OOP). Python Tutorial - Master Python Programming for Beginners From Scratch. https://www.pythontutorial.net/python-oop/
+
+> freeCodeCamp.org. (2021, October 13). Object Oriented Programming with Python - Full Course for Beginners [Video]. YouTube. https://www.youtube.com/watch?v=Ej_02ICOIgs
